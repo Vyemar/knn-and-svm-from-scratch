@@ -1,0 +1,54 @@
+# --------------- KNN --------------
+1. breast-cancer.csv
+DataSet: breast-cancer.csv
+Machine Learning Algorithm Chosen: knn
+Accuracy of Training (Scratch): 93.57%
+Accuracy of ScikitLearn Function: 93.57%
+
+Prediction Point: [11.06, 14.83, 70.31, 378.2, 0.07741, 0.04768, 0.02712, 0.007246, 0.1535, 0.06214, 0.1855, 0.6881, 1.263, 12.98, 0.004259, 0.01469, 0.0194, 0.004168, 0.01191, 0.003537, 12.68, 20.35, 80.79, 496.7, 0.112, 0.1879, 0.2079, 0.05556, 0.259, 0.09158]
+Predicted Class: B
+Actual Class: B
+
+2. data_banknote_authentication
+DataSet: data_banknote_authentication.txt
+Machine Learning Algorithm Chosen: knn
+Accuracy of Training (Scratch): 100.00%
+Accuracy of ScikitLearn Function: 100.00%
+
+Prediction Point: [-2.2501, 3.3129, -0.88369, -2.8974]
+Predicted Class: 1
+Actual Class: 1
+
+3. Iris.csv
+DataSet: Iris.csv
+Machine Learning Algorithm Chosen: knn
+Accuracy of Training (Scratch): 62.22%
+Accuracy of ScikitLearn Function: 62.22%
+
+Prediction Point: [7.6, 3.0, 6.6, 2.1]
+Predicted Class: Iris-virginica
+Actual Class: Iris-virginica
+
+
+# --------------- SVM ---------------
+1. breast-cancer.csv
+DataSet: breast-cancer.csv
+Machine Learning Algorithm Chosen: svm
+Accuracy of Training (Scratch): 69.01%
+Accuracy of ScikitLearn Function: 94.15%
+Prediction Point: [11.06, 14.83, 70.31, 378.2, 0.07741, 0.04768, 0.02712, 0.007246, 0.1535, 0.06214, 0.1855, 0.6881, 1.263, 12.98, 0.004259, 0.01469, 0.0194, 0.004168, 0.01191, 0.003537, 12.68, 20.35, 80.79, 496.7, 0.112, 0.1879, 0.2079, 0.05556, 0.259, 0.09158]
+Predicted Class: B
+Actual Class: B
+
+2. data_banknote_authentication
+DataSet: data_banknote_authentication.txt
+Machine Learning Algorithm Chosen: svm
+Accuracy of Training (Scratch): 98.79%
+Accuracy of ScikitLearn Function: 100.00%
+
+Prediction Point: [-2.2501, 3.3129, -0.88369, -2.8974]
+Predicted Class: 1
+Actual Class: 1
+
+3. Iris.csv
+Error -> Scratch SVM only supports binary datasets.
